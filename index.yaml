@@ -2,6 +2,30 @@ apiVersion: v1
 entries:
   vllm-stack:
   - apiVersion: v2
+    created: "2026-12-01T06:40:04.435232835Z"
+    dependencies:
+    - condition: kube-prometheus-stack.enabled
+      name: kube-prometheus-stack
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 82.4.3
+    - condition: prometheus-adapter.enabled
+      name: prometheus-adapter
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 5.3.0
+    - condition: k8s-aibom.enabled
+      name: k8s-aibom
+      repository: oci://ghcr.io/googlecloudplatform/charts
+      version: 1.5.1
+    description: The stack deployment of vLLM
+    digest: b27effc742a1a620c28f218cb95f7f57dddda4ee1266778a669c21e8320c1523
+    maintainers:
+    - name: apostac
+    name: vllm-stack
+    type: application
+    urls:
+    - vllm-stack-0.1.17.tgz
+    version: 0.1.17
+  - apiVersion: v2
     created: "2026-11-24T02:51:14.054803783Z"
     dependencies:
     - condition: kube-prometheus-stack.enabled
@@ -324,4 +348,4 @@ entries:
     urls:
     - vllm-stack-0.0.2.tgz
     version: 0.0.2
-generated: "2026-11-24T02:51:14.055018883Z"
+generated: "2026-12-01T06:40:04.43534197Z"
